@@ -1,0 +1,16 @@
+body {
+  background-color: aqua;
+}
+
+p {
+  front-size: xx-small;
+  color: beige
+}
+
+.green {
+  color: green
+} 
+
+.green a {
+  color: green
+}
